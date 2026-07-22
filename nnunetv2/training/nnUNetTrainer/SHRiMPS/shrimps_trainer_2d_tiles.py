@@ -16,6 +16,9 @@ try:
         SHRiMPSImageOnlyTrainer2DTiles,
         SHRiMPSTrainer2DTilesV2,
     )
+    from shrimps_core.trainers.shrimps_trainers_v4 import (
+        SHRiMPSTrainer2DTilesV4,
+    )
 except ImportError as e:
     raise ImportError(
         "Failed to import the SHRiMPS trainer implementations. "
@@ -27,5 +30,6 @@ except ImportError as e:
 __all__ = [
     "SHRiMPSTrainer2DTiles",
     "SHRiMPSTrainer2DTilesV2",
+    "SHRiMPSTrainer2DTilesV4",
     "SHRiMPSImageOnlyTrainer2DTiles",
 ]
