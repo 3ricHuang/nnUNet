@@ -18,6 +18,7 @@ try:
     )
     from shrimps_core.trainers.shrimps_trainers_v4 import (
         SHRiMPSTrainer2DTilesV4,
+        SHRiMPSTrainer2DTilesV41,
     )
 except ImportError as e:
     raise ImportError(
@@ -31,5 +32,6 @@ __all__ = [
     "SHRiMPSTrainer2DTiles",
     "SHRiMPSTrainer2DTilesV2",
     "SHRiMPSTrainer2DTilesV4",
+    "SHRiMPSTrainer2DTilesV41",
     "SHRiMPSImageOnlyTrainer2DTiles",
 ]
